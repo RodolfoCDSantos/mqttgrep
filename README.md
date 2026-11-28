@@ -2,6 +2,14 @@
 
 **mqttgrep** is a fast command-line MQTT traffic analyzer with an interactive ncurses ladder-diagram interface. It is inspired by [sngrep](https://github.com/irontec/sngrep).
 
+![mqttgrep start screen showing client and broker IPs, message count and first timestamp](mqtt01.png)
+
+*Start screen: after loading a capture file, mqttgrep shows the client and broker IP addresses, the number of messages exchanged and the timestamp of the first message.*
+
+![mqttgrep ladder diagram with timestamps, arrows, message contents and raw hex payload](mqtt02.png)
+
+*Ladder diagram: timestamps, client and broker IPs, arrows showing the origin and destination of each message with its content, and the raw hexadecimal payload in the footer.*
+
 ## Features
 
 - Analyze MQTT traffic from PCAP files or a live network interface
@@ -24,6 +32,10 @@ cd mqttgrep
 cmake -S . -B build
 cmake --build build
 ```
+
+### Teltonika RUT950 / RUT955 (RutOS 7.x)
+
+Prebuilt `.ipk` packages for `mips_24kc` are available in the [Releases](https://github.com/RodolfoCDSantos/mqttgrep/releases) page. See [docs/RUTOS_INSTALL.md](docs/RUTOS_INSTALL.md) for installation instructions.
 
 ## Usage
 
@@ -77,6 +89,14 @@ mqttgrep is an independent implementation inspired by [sngrep](https://github.co
 
 **mqttgrep** é um analisador rápido de tráfego MQTT para linha de comando, com interface interativa em ncurses e diagrama de escada. É inspirado no [sngrep](https://github.com/irontec/sngrep).
 
+![Tela inicial do mqttgrep com IPs do cliente e do broker, quantidade de mensagens e timestamp da primeira mensagem](mqtt01.png)
+
+*Tela inicial: ao carregar um arquivo de captura, o mqttgrep mostra os IPs do cliente e do broker, a quantidade de mensagens trocadas e o timestamp da primeira mensagem.*
+
+![Diagrama de escada do mqttgrep com timestamps, setas, conteúdo das mensagens e conteúdo hexadecimal](mqtt02.png)
+
+*Diagrama de escada: timestamps, IPs do cliente e do broker, setas indicando a origem e o destino das mensagens com o seu conteúdo e, no rodapé, o conteúdo em hexadecimal.*
+
 ## Recursos
 
 - Analisa tráfego MQTT de arquivos PCAP ou de uma interface de rede em tempo real
@@ -99,6 +119,10 @@ cd mqttgrep
 cmake -S . -B build
 cmake --build build
 ```
+
+### Teltonika RUT950 / RUT955 (RutOS 7.x)
+
+Pacotes `.ipk` pré-compilados para `mips_24kc` estão disponíveis na página de [Releases](https://github.com/RodolfoCDSantos/mqttgrep/releases). Consulte [docs/RUTOS_INSTALL.md](docs/RUTOS_INSTALL.md) para as instruções de instalação.
 
 ## Uso
 
